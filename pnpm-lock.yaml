@@ -188,7 +188,7 @@ overrides:
   brace-expansion@1.1.16: 1.1.22
   brace-expansion@2.1.2: 2.1.8
   brace-expansion@4.0.1: 5.0.13
-  brace-expansion@5.0.9: 5.0.13
+  brace-expansion@5.0.9: 5.1.2
   tar: '>=7.5.23'
   undici@6.27.0: 6.29.1
   undici@7.29.1: 7.30.2
@@ -2913,6 +2913,10 @@ packages:
 
   brace-expansion@5.0.13:
     resolution: {integrity: sha512-Vh3dmFbc4wZeox7M9I/0L9GfFd83Su4+yCck/OF9Gi/P/dAHn0RT7X4K9R7gMNMhDck3DvhR6QXsnQdjjgwNvQ==}
+    engines: {node: 20 || >=22}
+
+  brace-expansion@5.1.2:
+    resolution: {integrity: sha512-ELhY3JEerIBbhgW+rh0/8glkZAaMqn1x3BAvp3yTULSEGozMK/5PT6WTdBgsdvJqwwmv7MAQNOydfYbvK1Vgfw==}
     engines: {node: 20 || >=22}
 
   braces@3.0.3:
@@ -9103,6 +9107,10 @@ snapshots:
     dependencies:
       balanced-match: 4.0.4
 
+  brace-expansion@5.1.2:
+    dependencies:
+      balanced-match: 4.0.4
+
   braces@3.0.3:
     dependencies:
       fill-range: 7.1.1
@@ -11074,7 +11082,7 @@ snapshots:
 
   minimatch@10.2.6:
     dependencies:
-      brace-expansion: 5.0.13
+      brace-expansion: 5.1.2
 
   minimatch@11.0.9:
     dependencies:
