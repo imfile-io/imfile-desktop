@@ -187,7 +187,7 @@ overrides:
   svgo: ^4.0.2
   brace-expansion@1.1.16: 1.1.22
   brace-expansion@2.1.2: 2.1.8
-  brace-expansion@4.0.1: 5.0.13
+  brace-expansion@4.0.1: 5.1.4
   brace-expansion@5.0.9: 5.0.13
   tar: '>=7.5.23'
   undici@6.27.0: 6.29.1
@@ -3977,6 +3977,7 @@ packages:
   glob@13.0.7:
     resolution: {integrity: sha512-wfsFgXQ8A3SEI9XGf7Nl3Y9l7ffSrGh7SUCT7vU/2CzYPep9kjxAn1S40F9OPKxAMGCVl7HtNlJhrCJUeUq83g==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   glob@7.2.3:
     resolution: {integrity: sha512-nFR0zLpU2YCaRxwoCJvL6UvCH2JFyFVIvwTLsIf21AuHlMskA1hhTdk+LlYJtOlYt9v6dvszD2BGRqBL+iQK9Q==}
