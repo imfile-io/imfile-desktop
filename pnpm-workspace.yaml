@@ -35,7 +35,10 @@ overrides:
   brace-expansion@4.0.1: 5.0.13
   brace-expansion@5.0.9: 5.0.13
   # CVE GHSA-r292-9mhp-454m: tar 递归 DoS
-  tar: '>=7.5.23'
+  tar: '>=7.5.24'
   # CVE-2026-15157 / GHSA-m8rv-5g2x-5cg5: blob-like body.type CRLF 注入
-  undici@6.27.0: 6.29.1
-  undici@7.29.1: 7.30.2
+  # 仅同主版本覆盖，禁止跨到 8.x
+  undici@6.27.0: 6.29.2
+  undici@6.29.1: 6.29.2
+  undici@7.29.1: 7.30.5
+  undici@7.30.2: 7.30.5
