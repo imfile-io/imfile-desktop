@@ -244,7 +244,7 @@ importers:
         version: 2.7.2(supports-color@10.2.2)
       '@electron/remote':
         specifier: ^2.1.4
-        version: 2.1.4(electron@45.8.1(supports-color@10.2.2))
+        version: 2.1.4(electron@45.8.2(supports-color@10.2.2))
       '@element-plus/icons-vue':
         specifier: ^2.3.2
         version: 2.3.2(vue@3.5.47(typescript@6.0.3))
@@ -306,8 +306,8 @@ importers:
         specifier: ^9.0.0
         version: 9.0.1
       electron:
-        specifier: 45.8.1
-        version: 45.8.1(supports-color@10.2.2)
+        specifier: 45.8.2
+        version: 45.8.2(supports-color@10.2.2)
       electron-builder:
         specifier: ^26.18.0
         version: 26.18.0(electron-builder-squirrel-windows@26.18.0)(supports-color@10.2.2)
@@ -3484,8 +3484,8 @@ packages:
     resolution: {integrity: sha512-bO3y10YikuUwUuDUQRM4KfwNkKhnpVO7IPdbsrejwN9/AABJzzTQ4GeHwyzNSrVO+tEH3/Np255a3sVZpZDjvg==}
     engines: {node: '>=8.0.0'}
 
-  electron@45.8.1:
-    resolution: {integrity: sha512-3d2izUW6e6NBlGMToQLQ6PUj4/MJx2xNmxpLjIC21cLIa012dkSgjbtmBnrmASXxmxhtDdXKh2TBLUe1YX3nyA==}
+  electron@45.8.2:
+    resolution: {integrity: sha512-m8Nk0X0bvjDBzMiFaOAW55ZuL/Bd8E76RpWfKCLDnQSNck+pVjAVybLfSAd5ju6boPpZsetOKpTs/7/RND9mTQ==}
     engines: {node: '>= 22.12.0'}
     hasBin: true
 
@@ -7368,9 +7368,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@electron/remote@2.1.4(electron@45.8.1(supports-color@10.2.2))':
+  '@electron/remote@2.1.4(electron@45.8.2(supports-color@10.2.2))':
     dependencies:
-      electron: 45.8.1(supports-color@10.2.2)
+      electron: 45.8.2(supports-color@10.2.2)
 
   '@electron/universal@2.0.3(supports-color@10.2.2)':
     dependencies:
@@ -9684,7 +9684,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  electron@45.8.1(supports-color@10.2.2):
+  electron@45.8.2(supports-color@10.2.2):
     dependencies:
       '@electron-internal/extract-zip': 1.0.10
       '@electron/get': 5.1.0(supports-color@10.2.2)
