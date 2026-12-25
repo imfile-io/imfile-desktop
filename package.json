@@ -112,7 +112,7 @@
     "postcss": "^8.5.35",
     "postcss-loader": "^8.2.1",
     "randomatic": "^3.1.1",
-    "sass": "1.109.0",
+    "sass": "2.3.0",
     "sass-loader": "^17.2.0",
     "style-loader": "^4.0.0",
     "tailwindcss": "^4.3.5",
