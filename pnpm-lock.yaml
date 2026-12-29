@@ -319,7 +319,7 @@ importers:
         version: 3.0.0
       electron-log:
         specifier: ^5.4.4
-        version: 5.4.4
+        version: 5.5.0
       electron-store:
         specifier: ^12.0.0
         version: 12.0.0
@@ -3435,8 +3435,8 @@ packages:
   electron-is@3.0.0:
     resolution: {integrity: sha512-aQv1y3WrDZ+mtO8acbhiiip/8fa0Et7cvZyvlqJm2H7fih4hiJWEFRyYxzLgDG2kmiLdF8l3y5tbek5JFOPQkQ==}
 
-  electron-log@5.4.4:
-    resolution: {integrity: sha512-istWgaXjBfURBSS8LWVW9C3jsc6+ac+tY1lXrQEOTp0lVj+a4OlO1Tmqb36GgnEUDv92DGC9VI1HNXwJinWpgA==}
+  electron-log@5.5.0:
+    resolution: {integrity: sha512-a5igrpgWxweHRMxH1UXtULXfuaPkD492sBXNZmtBtjD2z0KXc5lzHCYPmpmehbC2aaR5VIhdnLvYEL3KzXxEuA==}
     engines: {node: '>= 14'}
 
   electron-publish@26.18.0:
@@ -9578,7 +9578,7 @@ snapshots:
       electron-is-dev: 0.3.0
       semver: 5.7.3
 
-  electron-log@5.4.4: {}
+  electron-log@5.5.0: {}
 
   electron-publish@26.18.0(supports-color@10.2.2):
     dependencies:
