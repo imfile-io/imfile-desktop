@@ -1,5 +1,6 @@
 - 修复 Windows 发布构建中 `npx electron-builder` 无法定位本地 CLI 的问题，改为 `pnpm exec electron-builder`
 - Linux 安装包不再构建 armv7l：Electron 45 已停止提供该架构预编译包
+- macOS 发布构建改用 `macos-15-intel`，避开 arm64 runner 容量不足导致无法分配的问题
 - 修复 macOS 安装包被 Gatekeeper 提示「已损坏」：启用 hardened runtime / entitlements、补齐公证钩子与 CI 签名密钥接入；未签名包在 DMG 与 README 中提供 `xattr` 绕过说明（#508）
 - 升级 pnpm 至 12.31.0、Electron 至 45.8.3、electron-vite 至 6、electron-store 至 12、Vue 至 3.5.48，并同步其余兼容范围内依赖
 - 修复便携模式迁移后 DHT 路径仍指向 AppData 的问题，并收紧路径改写与文件回收范围（#446、#447）

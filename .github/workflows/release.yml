@@ -57,7 +57,8 @@ jobs:
           retention-days: 90
 
   release-macos:
-    runs-on: macos-latest
+    # macos-latest 为 arm64，近期多次因容量不足无法分配 runner；改用 Intel 池构建 x64/arm64 安装包
+    runs-on: macos-15-intel
     permissions:
       contents: read
     environment: release
