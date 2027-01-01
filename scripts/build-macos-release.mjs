@@ -35,8 +35,8 @@ if (!hasCert) {
 writeFileSync(runtimeConfigPath, `${JSON.stringify(config, null, 2)}\n`)
 
 const result = spawnSync(
-  'npx',
-  ['electron-builder', '--mac', '--publish=never', '--config', runtimeConfigPath],
+  'pnpm',
+  ['exec', 'electron-builder', '--mac', '--publish=never', '--config', runtimeConfigPath],
   {
     cwd: root,
     stdio: 'inherit',
